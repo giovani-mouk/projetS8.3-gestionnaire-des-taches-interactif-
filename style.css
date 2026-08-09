@@ -1,0 +1,90 @@
+:root {
+  --primaire: #146c43;
+  --haute: #dc2626;
+  --moyenne: #f5b301;
+  --basse: #16a34a;
+  --fond: #f8fafc;
+  --carte: #ffffff;
+  --bordure: #e2e5e9;
+  --texte-muted: #6b7280;
+  --radius: 12px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--fond); padding: 24px; max-width: 900px; margin: 0 auto; }
+header h1 { margin-bottom: 20px; }
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+@media (max-width: 600px) { .kpi-row { grid-template-columns: 1fr; } }
+
+.carte-kpi {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+}
+.kpi-label { color: var(--texte-muted); font-size: 0.9rem; margin-bottom: 8px; }
+.kpi-valeur { font-size: 2rem; font-weight: 700; color: var(--primaire); }
+
+.barre-progression {
+  height: 12px;
+  background: var(--bordure);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+.barre-progression__remplissage {
+  height: 100%;
+  background: var(--primaire);
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.form-ajout {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: var(--carte);
+  padding: 16px;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+  align-items: end;
+}
+.form-ajout label { width: 100%; font-size: 0.85rem; color: var(--texte-muted); }
+.form-ajout input, .form-ajout select {
+  padding: 10px; border: 1px solid var(--bordure); border-radius: 8px; flex: 1;
+}
+.form-ajout button {
+  padding: 10px 20px; background: var(--primaire); color: white; border: none; border-radius: 8px; cursor: pointer;
+}
+
+.barre-filtres-taches { display: flex; gap: 8px; margin-bottom: 16px; }
+.btn-filtre-tache {
+  padding: 8px 16px; border: 1px solid var(--bordure); background: white; border-radius: 999px; cursor: pointer;
+}
+.btn-filtre-tache.active { background: var(--primaire); color: white; border-color: var(--primaire); }
+
+.liste-taches { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.tache {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-left: 4px solid var(--moyenne);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.tache.priorite-haute { border-left-color: var(--haute); }
+.tache.priorite-moyenne { border-left-color: var(--moyenne); }
+.tache.priorite-basse { border-left-color: var(--basse); }
+.tache.terminee .tache__titre { text-decoration: line-through; opacity: 0.5; }
+.tache__actions { display: flex; gap: 8px; }
+.tache__actions button {
+  border: none; background: transparent; cursor: pointer; font-size: 1.1rem;
+}

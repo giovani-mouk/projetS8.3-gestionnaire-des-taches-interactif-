@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestionnaire de tâches</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Gestionnaire de tâches</h1>
+  </header>
+
+  <main>
+    <section class="kpi-row">
+      <div class="carte-kpi">
+        <p class="kpi-label">Total</p>
+        <p class="kpi-valeur" id="kpi-total">0</p>
+      </div>
+      <div class="carte-kpi">
+        <p class="kpi-label">Terminées</p>
+        <p class="kpi-valeur" id="kpi-terminees">0</p>
+      </div>
+      <div class="carte-kpi">
+        <p class="kpi-label">Taux de complétion</p>
+        <p class="kpi-valeur" id="kpi-taux">0%</p>
+      </div>
+    </section>
+
+    <div class="barre-progression">
+      <div class="barre-progression__remplissage" id="barre-remplissage"></div>
+    </div>
+
+    <form id="form-ajout" class="form-ajout">
+      <label for="titre-tache">Nouvelle tâche</label>
+      <input type="text" id="titre-tache" placeholder="Titre de la tâche" required>
+      <select id="priorite-tache">
+        <option value="haute">Haute</option>
+        <option value="moyenne" selected>Moyenne</option>
+        <option value="basse">Basse</option>
+      </select>
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <section class="barre-filtres-taches">
+      <button class="btn-filtre-tache active" data-filtre="toutes">Toutes</button>
+      <button class="btn-filtre-tache" data-filtre="en_cours">En cours</button>
+      <button class="btn-filtre-tache" data-filtre="terminees">Terminées</button>
+    </section>
+
+    <ul id="liste-taches" class="liste-taches"></ul>
+  </main>
+
+  <script src="taches.js"></script>
+</body>
+</html>
