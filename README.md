@@ -5,7 +5,7 @@ Tableau de bord de gestion de tâches : ajout, suppression, complétion, filtrag
 ## Fonctionnalités
 - Ajouter une tâche (titre + priorité) via le formulaire
 - Marquer une tâche comme terminée (bouton ✓)
-- Supprimer une tâche (bouton 🗑)
+- Supprimer une tâche (bouton trash)
 - Filtrer : Toutes / En cours / Terminées
 - Statistiques automatiques : total, terminées, taux de complétion (barre de progression CSS)
 

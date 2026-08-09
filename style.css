@@ -69,7 +69,7 @@ header h1 { margin-bottom: 20px; }
 }
 .btn-filtre-tache.active { background: var(--primaire); color: white; border-color: var(--primaire); }
 
-.liste-taches { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.liste-taches { list-style: none; display: flex; flex-direction: column; gap: 10px; transition: 4s;}
 .tache {
   display: flex;
   justify-content: space-between;
@@ -79,7 +79,11 @@ header h1 { margin-bottom: 20px; }
   border-left: 4px solid var(--moyenne);
   border-radius: 8px;
   padding: 14px 16px;
+  transition:  0.3s ease;
 }
+
+.tache:hover { box-shadow: 0 4px 6px var(--basse)}
+
 .tache.priorite-haute { border-left-color: var(--haute); }
 .tache.priorite-moyenne { border-left-color: var(--moyenne); }
 .tache.priorite-basse { border-left-color: var(--basse); }
@@ -87,4 +91,25 @@ header h1 { margin-bottom: 20px; }
 .tache__actions { display: flex; gap: 8px; }
 .tache__actions button {
   border: none; background: transparent; cursor: pointer; font-size: 1.1rem;
+}
+
+i { pointer-events: none;
+  color: var(--primaire);
+
+}
+
+.fas.fa-trash {
+  color: var(--haute);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.fas.fa-plus{
+  color: var(--carte);
+  cursor: pointer;
+}
+
+.fas.fa-list{
+  color: var(--carte);
+  cursor: pointer;
 }

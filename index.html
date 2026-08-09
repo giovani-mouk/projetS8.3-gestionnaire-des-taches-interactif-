@@ -5,24 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gestionnaire de tâches</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/fontawesome.min.css" integrity="sha512-WAQldzapOKc+yIZB/g4npsWhF43dQ74uxwR6WkySVIKVGKaVNSuRw19CQeqN2OmYmg34g7TsZv3sh9nsQXYj3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 </head>
 <body>
   <header>
-    <h1>Gestionnaire de tâches</h1>
+    <h1>Gestionnaire de tâches <i class="fas fa-tasks"></i></h1>
   </header>
 
   <main>
     <section class="kpi-row">
       <div class="carte-kpi">
-        <p class="kpi-label">Total</p>
+        <p class="kpi-label">Total <i class="fas fa-tasks"></i> </p>
         <p class="kpi-valeur" id="kpi-total">0</p>
       </div>
       <div class="carte-kpi">
-        <p class="kpi-label">Terminées</p>
+        <p class="kpi-label">Terminées <i class="fas fa-check-circle"></i></p>
         <p class="kpi-valeur" id="kpi-terminees">0</p>
       </div>
       <div class="carte-kpi">
-        <p class="kpi-label">Taux de complétion</p>
+        <p class="kpi-label">Taux de complétion <i class="fas fa-percentage"></i></p>
         <p class="kpi-valeur" id="kpi-taux">0%</p>
       </div>
     </section>
@@ -32,20 +35,20 @@
     </div>
 
     <form id="form-ajout" class="form-ajout">
-      <label for="titre-tache">Nouvelle tâche</label>
+      <label for="titre-tache">Nouvelle tâche </label>
       <input type="text" id="titre-tache" placeholder="Titre de la tâche" required>
       <select id="priorite-tache">
         <option value="haute">Haute</option>
         <option value="moyenne" selected>Moyenne</option>
         <option value="basse">Basse</option>
       </select>
-      <button type="submit">Ajouter</button>
+      <button type="submit">Ajouter <i class="fas fa-plus"></i></button>
     </form>
 
     <section class="barre-filtres-taches">
-      <button class="btn-filtre-tache active" data-filtre="toutes">Toutes</button>
-      <button class="btn-filtre-tache" data-filtre="en_cours">En cours</button>
-      <button class="btn-filtre-tache" data-filtre="terminees">Terminées</button>
+      <button class="btn-filtre-tache active" data-filtre="toutes">Toutes <i class="fas fa-list"></i></button>
+      <button class="btn-filtre-tache" data-filtre="en_cours">En cours <i class="fas fa-clock"></i></button>
+      <button class="btn-filtre-tache" data-filtre="terminees">Terminées <i class="fas fa-check-circle"></i></button>
     </section>
 
     <ul id="liste-taches" class="liste-taches"></ul>

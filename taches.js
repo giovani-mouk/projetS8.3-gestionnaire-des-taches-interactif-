@@ -54,8 +54,8 @@ function render() {
       <li class="tache priorite-${t.priorite} ${t.terminee ? "terminee" : ""}">
         <span class="tache__titre">${t.titre}</span>
         <div class="tache__actions">
-          <button data-action="terminer" data-id="${t.id}" title="Marquer terminé">✓</button>
-          <button data-action="supprimer" data-id="${t.id}" title="Supprimer">🗑</button>
+          <button data-action="terminer" data-id="${t.id}" title="Marquer terminé"><i class="fas fa-check-circle"></i></button>
+          <button data-action="supprimer" data-id="${t.id}" title="Supprimer"><i class="fas fa-trash"></i></button>
         </div>
       </li>
     `
