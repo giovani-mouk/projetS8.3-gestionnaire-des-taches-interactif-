@@ -21,3 +21,6 @@ _(à ajouter : capture d'écran du tableau de bord ici)_![alt text](<Screenshot 
 - `basculerTermine(id)`
 - `filtrerTaches(statut)`
 - `calculerStatistiques()`
+
+ Auteur: Giovani MOUKOKO
+ Akieni Academy
